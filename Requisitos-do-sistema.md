@@ -27,7 +27,7 @@ R021 | Mostrar a lista de itens divididos por categoria em modo "árvore" | RNF 
 R022 | Buscar usuários | RF |   | Alto | Alta | Baixo
 R023 | Adicionar usuários na lista de contatos | RF | R022 | Médio| Média | Baixo
 R024 | Comunicação entre usuário | RF | R023 | Médio | Média | Médio
-
+R025 | Usuário fixar em seu perfil 3 itens da sua coleção que mais gostar | RNF |   | Médio | Baixo | Baixo
 
 
 </center>
