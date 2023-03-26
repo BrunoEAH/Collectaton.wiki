@@ -21,5 +21,5 @@ R015 | Gerar relatório de itens cadastrados | RF |   | Médio | Média | Baixo
 R016 | Gerar relatório de empréstimos de itens | RF | R006 | Médio | Média | Médio
 R017 | Gerar relatório de vendas de itens | RF | R009 | Médio | Média | Médio
 R018 | Gerar relatório de trocas de itens | RF | R012 | Médio | Média | Médio
-
+R019 | Software suspender a conta do usuário após 10 minutos sem interação | RNF |   | Baixo | Baixa | Baixo
 </center>
