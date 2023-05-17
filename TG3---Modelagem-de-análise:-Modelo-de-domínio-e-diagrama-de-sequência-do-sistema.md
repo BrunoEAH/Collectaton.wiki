@@ -1,5 +1,7 @@
 Elabore o modelo de domínio, utilizando o diagrama de classes, para o sistema do projeto em desenvolvimento.<br>
-
+Modelo de domínio para a troca:
+<br>
+![image](https://github.com/BrunoEAH/Collectaton/assets/111454984/875a9ffe-e6a9-4b24-b12c-45c75729f464)
 <br>
 Elabore pelo menos uma especificação de caso de uso completa. <br>
 
