@@ -1,0 +1,1 @@
+Elabore os casos de teste para o método “calcularFatura” da classe “Calculadora” do projeto “faturaenergia” (disponibilizado no Moodle), utilizando uma técnica caixa-preta (critério mais adequado).
